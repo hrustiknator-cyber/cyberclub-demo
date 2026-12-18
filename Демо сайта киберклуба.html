@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Демо сайта киберклуба</title>
+<meta name="claude:search" content="Демонстрационный сайт вымышленного компьютерного клуба «Сайга» на русском языке. Посетитель смотрит цены и залы, выбирает места на схеме, дату и пакет, видит сумму и копирует готовый текст брони для WhatsApp. Тёмно-бирюзовая страница с коралловым и жёлтым, рисунок игрового зала. Также: лендинг киберклуба, онлайн-бронирование мест.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Golos+Text:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#06363a;--deep:#03252a;--lift:#0c4a4e;--ink:#f4fbf6;--soft:#b9d8d3;--hot:#ff6b4a;--sun:#ffe45c;--dark:#08262a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,"Golos Text",sans-serif;line-height:1.08;margin:0;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(23px,3.4vw,38px)}h3{font-size:19px;font-weight:600}
+p{margin:0;max-width:62ch}a{color:inherit}
+.in{max-width:1240px;margin:auto;padding:0 max(16px,4vw)}
+.band{padding-block:clamp(44px,7vw,88px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:0;border-radius:10px;background:var(--sun);color:var(--dark);font:700 17px "Golos Text",sans-serif;text-decoration:none;cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn:focus-visible{outline-color:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.demo{background:var(--sun);color:var(--dark);font-size:15px;padding:8px 0}
+header{position:sticky;top:0;z-index:5;background:var(--deep)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+.logo{font:800 20px Unbounded,sans-serif;text-decoration:none}
+nav{display:flex;gap:4px}nav a{padding:11px 10px;text-decoration:none;font-weight:500}nav a:hover{color:var(--sun)}
+@media(max-width:560px){nav .opt{display:none}}
+</style>
+<div class="demo"><div class="in">Демо-версия: клуб «Сайга», цены, места и адрес вымышлены.</div></div>
+<header><div class="in"><a class="logo" href="#top">Сайга</a><nav aria-label="Разделы"><a class="opt" href="#prices">Цены</a><a class="opt" href="#halls">Залы</a><a href="#book">Бронь</a><a href="#contacts">Контакты</a></nav></div></header>
+
+<style>
+.hero{background:var(--hot);color:var(--dark);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:24px;padding-right:0;max-width:1400px}
+.hero .txt{padding-block:36px;display:grid;gap:20px;justify-items:start}
+.hero h1{font-size:clamp(27px,3.1vw,42px)}
+.hero p{font-size:19px;font-weight:500}
+.hero .btn{background:var(--dark);color:#fff}
+.hero svg{display:block;width:100%;height:auto}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr);padding:0;gap:0}.hero .txt{padding:32px 16px 22px}}
+</style>
+<section class="hero" id="top"><div class="in">
+<div class="txt"><h1>Компьютерный клуб, где место ждёт вас</h1><p>Выберите кресло на схеме, увидите цену сразу и придёте к включённому компьютеру. Работаем круглосуточно.</p><a class="btn" href="#book">Выбрать место</a></div>
+<svg viewBox="0 0 760 520" role="img" aria-label="Игровой зал: ряд мониторов под настенным рисунком сайгака">
+<defs><linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bdf0e2"/><stop offset="1" stop-color="#3fa99f"/></linearGradient></defs>
+<rect width="760" height="520" fill="#0c4a4e"/><circle cx="400" cy="200" r="178" fill="#ffe45c"/>
+<g transform="translate(80 18) scale(.8)"><path d="M352 150C328 102 330 54 356 14C352 62 364 102 386 140Z" fill="#f7dcb4"/><path d="M420 140C436 98 438 54 424 12C458 50 464 106 446 152Z" fill="#f7dcb4"/>
+<g stroke="#b86f45" stroke-width="6" stroke-linecap="round"><path d="M340 102l22-8M338 78l19-6M341 54l14-4M441 94l20 8M442 70l17 6M439 46l13 5"/></g>
+<path d="M342 164C304 150 284 160 272 182C298 198 322 196 344 188ZM456 164C494 150 514 160 526 182C500 198 476 196 454 188Z" fill="#b86f45"/>
+<path d="M340 150C362 126 436 126 458 150C470 190 456 226 456 262C458 312 440 344 400 344C360 344 342 312 344 262C344 226 328 190 340 150Z" fill="#d98e58"/>
+<path d="M400 132C434 132 450 140 458 150C470 190 456 226 456 262C458 312 440 344 400 344Z" fill="#c17444"/>
+<path d="M356 262C368 236 432 236 444 262C456 312 438 338 400 338C362 338 344 312 356 262Z" fill="#f2bd8a"/>
+<ellipse cx="379" cy="306" rx="13" ry="18" fill="#08262a"/><ellipse cx="421" cy="306" rx="13" ry="18" fill="#08262a"/>
+<ellipse cx="358" cy="196" rx="11" ry="13" fill="#08262a"/><ellipse cx="442" cy="196" rx="11" ry="13" fill="#08262a"/><circle cx="355" cy="191" r="4" fill="#fff"/><circle cx="439" cy="191" r="4" fill="#fff"/>
+<path d="M324 186C326 100 474 100 476 186" fill="none" stroke="#08262a" stroke-width="15"/><rect x="310" y="172" width="28" height="56" rx="13" fill="#ff6b4a"/><rect x="462" y="172" width="28" height="56" rx="13" fill="#d84c2e"/></g>
+<g id="desks"></g><rect y="418" width="760" height="20" fill="#f4fbf6"/><rect y="438" width="760" height="82" fill="#03252a"/><g id="chairs"></g>
+</svg></div></section>
+
+<style>
+#prices{background:var(--ink);color:var(--dark)}
+#prices .in{display:grid;gap:24px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:15px 6px;border-bottom:2px solid #c9ded8}th:first-child,td:first-child{text-align:left}
+thead th{font-size:15px;font-weight:500}tbody th{font-weight:700}td{font:600 clamp(14px,2.3vw,23px) Unbounded,sans-serif;white-space:nowrap}
+#prices td.n{color:#b93216}
+@media(max-width:560px){th,td{padding:13px 3px}td{font:700 16px "Golos Text",sans-serif}thead th{font-size:13px}tbody th{font-size:15px}}
+</style>
+<section class="band" id="prices"><div class="in"><h2>Одна цена для всех: на сайте, в чате и на кассе</h2>
+<table><thead><tr><th>Зал</th><th>1 час</th><th>3 часа</th><th>5 часов</th><th>Ночь</th></tr></thead><tbody id="pt"></tbody></table>
+<p>Цены в тенге за одно место. Ночной пакет действует с 22:00 до 08:00.</p></div></section>
+
+<style>
+#halls .in{display:grid;gap:30px}
+.hs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px}
+.hs article{display:grid;gap:12px;align-content:start;padding-block:22px;border-top:2px solid var(--soft)}
+.hs b{font:800 44px/1 Unbounded,sans-serif;color:var(--sun)}
+.hs dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 14px}dt{color:var(--soft)}dd{margin:0;font-weight:500}
+@media(max-width:820px){.hs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="halls"><div class="in"><h2>Три зала под разную игру</h2><div class="hs" id="hs"></div></div></section>
+
+<style>
+#book{background:var(--deep)}
+#book .in{display:grid;gap:26px}
+.bk{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:36px}
+.map,.form{display:grid;gap:18px;align-content:start}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{min-height:46px;padding:8px 16px;border:2px solid var(--soft);border-radius:10px;background:none;color:var(--ink);font:500 16px "Golos Text",sans-serif;cursor:pointer}
+.tabs [aria-pressed=true]{background:var(--ink);color:var(--dark);border-color:var(--ink)}
+.seats{display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));gap:10px;background:var(--lift);padding:clamp(12px,3vw,26px);border-radius:14px}
+.seats button{min-height:clamp(58px,7vw,88px);border:0;border-bottom:6px solid #8fb9b2;border-radius:9px 9px 5px 5px;background:var(--ink);color:var(--dark);font:600 16px Unbounded,sans-serif;cursor:pointer;padding:0}
+.seats [aria-pressed=true]{background:var(--hot);border-color:#b93216}
+.seats :disabled{background:#1d5d60;color:#a9cbc6;border-color:#1d5d60;cursor:not-allowed;text-decoration:line-through}
+.form label{display:grid;gap:6px;font-weight:500}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+input,select{width:100%;min-height:48px;padding:9px 12px;border:2px solid var(--soft);border-radius:10px;background:var(--bg);color:var(--ink);font:16px "Golos Text",sans-serif}
+.sum{font:800 clamp(32px,5vw,46px)/1 Unbounded,sans-serif;color:var(--sun)}
+#msg{background:#d9f7cf;color:#12301b;border-radius:14px 14px 4px 14px;padding:14px 16px;white-space:pre-line;overflow-wrap:anywhere}
+.small{font-size:15px;color:var(--soft)}
+@media(max-width:820px){.bk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="book"><div class="in"><h2>Забронируйте место</h2>
+<div class="bk"><div class="map"><div class="tabs" id="tabs" role="group" aria-label="Зал"></div><div class="seats" id="seats" role="group" aria-label="Места"></div><p class="small">Нажмите на свободные места. Зачёркнутые заняты (пример).</p><h3>Сообщение для клуба</h3><div id="msg"></div></div>
+<form class="form" id="form"><div class="two"><label for="date">Дата<input type="date" id="date" required></label><label for="time">Начало<select id="time"></select></label></div>
+<label for="pack">Пакет<select id="pack"></select></label><label for="who">Ваше имя<input id="who" maxlength="40" autocomplete="given-name"></label>
+<div><div class="sum" id="sum"></div><span class="small" id="calc"></span></div><button class="btn" id="send">Скопировать бронь</button><p class="small" id="note" role="status">На рабочем сайте эта кнопка откроет WhatsApp клуба с готовым текстом.</p></form></div></div></section>
+
+<style>
+#contacts{background:var(--hot);color:var(--dark)}
+#contacts .in{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
+#contacts p{font-size:18px}
+@media(max-width:820px){#contacts .in{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--deep);padding:24px 0;color:var(--soft);font-size:15px}
+</style>
+<section class="band" id="contacts"><div class="in"><h2>Открыто всегда</h2><div><h3>Адрес</h3><p>Алматы, здесь будет адрес клуба, ориентир и вход</p></div><div><h3>Связь</h3><p>Здесь будут телефон, WhatsApp и Instagram клуба</p></div></div></section>
+<footer><div class="in">Демонстрационный сайт. «Сайга» не является реальным клубом.</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),fmt=n=>n.toLocaleString('ru-RU')+' ₸';
+const halls=[
+{n:'Стандарт',p:[700,1800,2800,3500],s:20,c:5,busy:[2,3,8,14,15],d:[['Видеокарта','RTX 4060'],['Монитор','24″, 240 Гц'],['Кому','Одному или с друзьями']]},
+{n:'VIP',p:[1100,2900,4500,5500],s:10,c:5,busy:[1,7],d:[['Видеокарта','RTX 5070'],['Монитор','27″, 360 Гц'],['Кому','Команде из пяти игроков']]},
+{n:'PS5',p:[1500,3900,6000,7500],s:4,c:2,busy:[3],d:[['Приставка','PlayStation 5'],['Экран','55″, 4K'],['Кому','Вдвоём на диване']]}];
+const packs=['1 час','3 часа','5 часов','Ночь, 22:00–08:00'];
+$('pt').innerHTML=halls.map(h=>`<tr><th>${h.n}</th>${h.p.map((x,i)=>`<td${i==3?' class="n"':''}>${x.toLocaleString('ru-RU')}</td>`).join('')}</tr>`).join('');
+$('hs').innerHTML=halls.map(h=>`<article><h3>${h.n}</h3><div><b>${h.s}</b> ${h.s==4?'места':'мест'}</div><dl>${h.d.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></article>`).join('');
+$('desks').innerHTML=[20,205,390,575].map(x=>`<path d="M${x+68} 400h30v20h-30z" fill="#03252a"/><rect x="${x}" y="300" width="166" height="104" rx="8" fill="#03252a"/><rect x="${x+8}" y="308" width="150" height="86" rx="3" fill="url(#scr)"/><path d="M${x+8} 394v-24l34-26 28 20 36-34 52 40v24z" fill="#0c4a4e"/><circle cx="${x+126}" cy="328" r="9" fill="#ffe45c"/>`).join('');
+$('chairs').innerHTML=[58,243,428,613].map((x,i)=>`<path d="M${x} 520V${440}q0-34 34-34h22q34 0 34 34v80z" fill="${i==2?'#ffe45c':'#ff6b4a'}"/><path d="M${x+58} 406q32 2 32 34v80h-22v-76q0-26-10-38z" fill="${i==2?'#d9b92e':'#d84c2e'}"/><rect x="${x+24}" y="420" width="42" height="18" rx="9" fill="#08262a"/>`).join('');
+$('time').innerHTML=Array.from({length:24},(_,i)=>`<option>${String(i).padStart(2,'0')}:00</option>`).join('');
+$('pack').innerHTML=packs.map((p,i)=>`<option value="${i}">${p}</option>`).join('');
+const now=new Date(),iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const start=old=>{
+ const st=Object.assign({hall:1,seats:[3,4,5],date:iso(now),time:'19:00',pack:1,who:''},old||{});
+ $('date').min=iso(now);$('date').value=st.date;$('time').value=st.time;$('pack').value=st.pack;$('who').value=st.who;
+ const text=()=>{const d=st.date.split('-').reverse().join('.'),h=halls[st.hall];
+  return `Здравствуйте! Хочу забронировать.\nЗал: ${h.n}\nМеста: ${st.seats.join(', ')}\nДата: ${d}, ${st.pack==3?'ночь с 22:00 до 08:00':`с ${st.time}, ${packs[st.pack]}`}\nСумма: ${fmt(h.p[st.pack]*st.seats.length)}${st.who.trim()?`\nИмя: ${st.who.trim()}`:''}`};
+ const calc=()=>{const h=halls[st.hall],n=st.seats.length;$('time').disabled=st.pack==3;
+  $('sum').textContent=fmt(h.p[st.pack]*n);$('calc').textContent=n?`Мест: ${n} × ${fmt(h.p[st.pack])}`:'Выберите хотя бы одно место';
+  $('msg').textContent=n?text():'Здесь появится текст брони';$('send').disabled=!n;$('send').style.opacity=n?1:.5};
+ const draw=()=>{const h=halls[st.hall];
+  $('tabs').innerHTML=halls.map((x,i)=>`<button type="button" data-h="${i}" aria-pressed="${i==st.hall}">${x.n}</button>`).join('');
+  $('seats').style.setProperty('--c',h.c);
+  $('seats').innerHTML=Array.from({length:h.s},(_,i)=>{const k=i+1,b=h.busy.includes(k);return `<button type="button" data-s="${k}" aria-label="Место ${k}${b?', занято':''}" ${b?'disabled':`aria-pressed="${st.seats.includes(k)}"`}>${k}</button>`}).join('');calc()};
+ $('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;st.hall=+b.dataset.h;st.seats=[];draw();$('tabs').children[st.hall].focus()};
+ $('seats').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=+b.dataset.s;st.seats=st.seats.includes(k)?st.seats.filter(x=>x!=k):[...st.seats,k].sort((a,b)=>a-b);b.setAttribute('aria-pressed',st.seats.includes(k));calc()};
+ $('form').oninput=()=>{st.date=$('date').value;st.time=$('time').value;st.pack=+$('pack').value;st.who=$('who').value;calc()};
+ $('form').onsubmit=async e=>{e.preventDefault();try{await navigator.clipboard.writeText(text());$('note').textContent='Текст скопирован. На рабочем сайте здесь откроется WhatsApp клуба.'}catch{$('note').textContent='Не удалось скопировать. Выделите текст сообщения вручную.'}};
+ draw();window.claude?.hot?.snapshot?.(()=>st);
+};
+const hot=window.claude?.hot;hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>
